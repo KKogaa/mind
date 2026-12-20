@@ -1,12 +1,14 @@
 ---
-title: Azure AI Fundamentals (AI-900)
-tags: [azure, ai, ai-900, certification, moc]
+title: Azure AI Fundamentals (AI-901)
+tags: [azure, ai, ai-901, certification, passed, moc]
 up: "[[azure]]"
 ---
 
-# Azure AI Fundamentals (AI-900)
+# Azure AI Fundamentals (AI-901)
 
-Study hub for the AI Fundamentals exam. The material used to live inline here; it now lives in atomic notes and this page is the index by exam objective.
+> [!success] Passed: Microsoft Certified: Azure AI Fundamentals (AI-901).
+
+Study hub for the AI Fundamentals exam, kept as reference. The material used to live inline here; it now lives in atomic notes and this page is the index by exam objective.
 
 ## Describe Artificial Intelligence workloads and considerations
 

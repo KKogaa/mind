@@ -62,4 +62,4 @@ Projects manage assets such as:
 ## Related
 
 - [[azure-ai-103-microsoft-learn]] — AI-102 study hub.
-- [[azure-ai-901]] — AI-900 study hub.
+- [[azure-ai-901]] — AI-901 study hub (passed).

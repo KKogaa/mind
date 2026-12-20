@@ -20,6 +20,7 @@ up: "[[goals]]"
 - try the one billion row challenge, do this in java and with pyspark etl
 - practice using spring batch
 # Certifications
+- ~~azure ai fundamentals (AI-901)~~ passed
 - microsoft azure cloud developer associate
 - aws developer
 - aws solution architect 

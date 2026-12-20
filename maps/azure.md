@@ -11,7 +11,7 @@ Map of content for the Azure certification tracks.
 | Track | Status | Hub |
 | --- | --- | --- |
 | AZ-204 Developer Associate | active | this page |
-| AI-900 AI Fundamentals | active | [[azure-ai-901]] |
+| AI-901 AI Fundamentals | passed | [[azure-ai-901]] |
 | AI-102 AI Engineer | active | [[azure-ai-103-microsoft-learn]] |
 
 Open gaps: [[azure-study-todo]] · Practice bank: [[exam-questions]]
@@ -45,7 +45,7 @@ Open gaps: [[azure-study-todo]] · Practice bank: [[exam-questions]]
 - [[azure-service-health]]
 - [[azure-migrate]]
 
-## AI Fundamentals (AI-900)
+## AI Fundamentals (AI-901, passed)
 
 Hub: [[azure-ai-901]]
 

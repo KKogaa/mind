@@ -6,7 +6,7 @@ up: "[[azure]]"
 
 # Responsible AI
 
-Microsoft's framework for building AI systems that are trustworthy. Examined in both [[azure-ai-901]] (AI-900) and [[azure-ai-103-microsoft-learn]] (AI-102), and a design constraint on every workload in [[ai-workloads]].
+Microsoft's framework for building AI systems that are trustworthy. Examined in both [[azure-ai-901]] (AI-901) and [[azure-ai-103-microsoft-learn]] (AI-102), and a design constraint on every workload in [[ai-workloads]].
 
 ## Why it exists: unintended consequences
 
