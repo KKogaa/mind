@@ -55,3 +55,10 @@ When picking, weigh:
 - Accuracy.
 - Cost.
 - [[responsible-ai]] considerations.
+
+## Related
+
+- [[azure-ai-901]] — the exam this note routes for.
+- [[microsoft-foundry]] — where the Azure tools behind each workload live.
+- [[responsible-ai]] — a design constraint on every workload.
+- [[generative-ai-models]] — the generative AI workload in depth.

@@ -50,3 +50,11 @@ Good user prompts include:
 ## Using prompts in Foundry
 
 In [[microsoft-foundry]], prompts can be tested and refined directly within the development environment. Prompt design is a key skill when building generative AI applications and [[foundry-agents]].
+
+## Related
+
+- [[generative-ai-models]] — inference parameters, the other half of controlling output.
+- [[foundry-agents]] — the system prompt defines an agent's behavior and boundaries.
+- [[responsible-ai]] — system prompts carry the safety boundaries.
+- [[microsoft-foundry]] — where prompts are tested and refined in the playground.
+- [[azure-ai-102]] — the active cert, which covers system and user prompts.
