@@ -32,4 +32,4 @@ Three separate lists, kept apart on purpose:
 
 - [[programming]]
 - [[azure]] — the certification track under way.
-- [[finance]] — the finance-tracker goal lands here.
+- [[finance]]

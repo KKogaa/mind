@@ -16,9 +16,9 @@ Tracked in [[short-term-goals]]. Passed: [[azure-ai-901]] (AI-901). Active study
 
 ## Skills to build
 
-## Masters degree
+## MBA in Peru
 
-Options captured in [[short-term-goals]].
+Tracked in [[short-term-goals]].
 
 ## Related
 

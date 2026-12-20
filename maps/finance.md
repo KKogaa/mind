@@ -16,6 +16,4 @@ up: "[[index]]"
 
 ## Related
 
-- [[things-todo]] — the finance-tracker build items.
-- [[short-term-goals]] — the Angular + Spring Boot finance app.
 - [[goals]]
