@@ -8,7 +8,6 @@ up: "[[goals]]"
 
 ## Competitive programming
 - do this using Java 
-- do a leetcode medium once per day
 - topic grind
 - grind medium level problems
 

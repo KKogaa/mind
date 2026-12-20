@@ -21,6 +21,6 @@ https://codeforces.com/blog/entry/97426
 
 ## Related
 
-- [[short-term-goals]] — the daily-practice commitments.
+- [[short-term-goals]] — the practice commitments.
 - [[career-roadmap]] — the interview-prep track.
 - [[project-ideas]] — where practice turns into portfolio work.
