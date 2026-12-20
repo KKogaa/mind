@@ -6,10 +6,6 @@ up: "[[index]]"
 
 # Finance
 
-## Tracking
-
-- [[cash-flow]] — monthly in/out and account totals.
-
 ## Investing
 
 - [[trading]] — crypto.

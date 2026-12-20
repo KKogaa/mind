@@ -12,4 +12,4 @@ up: "[[finance]]"
 
 ## Related
 
-- [[cash-flow]] — where gains and losses show up.
+- [[finance]] — the finance map.
