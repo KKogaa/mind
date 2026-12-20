@@ -22,6 +22,7 @@ Three separate lists, kept apart on purpose:
 ## Active
 
 - [[short-term-goals]] — the current commitments across competitive programming, development, and certifications.
+- [[claude-certified-developer]] — the active cert.
 - [[bcp-lead]] — current client project.
 
 ## Ideas
@@ -31,5 +32,5 @@ Three separate lists, kept apart on purpose:
 ## Related maps
 
 - [[programming]]
-- [[azure]] — the certification track under way.
+- [[azure]] — the Azure certification track, AI-102 next.
 - [[finance]]

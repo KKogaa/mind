@@ -23,7 +23,8 @@ up: "[[goals]]"
 
 ## Certifications
 - ~~azure ai fundamentals (AI-901)~~ passed
-- azure ai engineer associate (AI-102) — active, hub in [[azure-ai-102]]
+- claude certified developer: foundations — active, notes in [[claude-certified-developer]]
+- azure ai engineer associate (AI-102) — next, after the Claude cert, hub in [[azure-ai-102]]
 - microsoft azure cloud developer associate (AZ-204) — paused
 - aws developer
 - aws solution architect 

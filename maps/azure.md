@@ -12,7 +12,7 @@ Map of content for the Azure certification tracks.
 | --- | --- | --- |
 | AZ-204 Developer Associate | paused | this page |
 | AI-901 AI Fundamentals | passed | [[azure-ai-901]] |
-| AI-102 AI Engineer | active | [[azure-ai-102]] |
+| AI-102 AI Engineer | next, after the Claude cert | [[azure-ai-102]] |
 
 Open gaps: [[azure-study-todo]] · Practice bank: [[exam-questions]]
 
@@ -58,7 +58,7 @@ Hub: [[azure-ai-901]]
 - [[computer-vision]]
 - [[information-extraction]]
 
-## AI Engineer (AI-102, active)
+## AI Engineer (AI-102, next)
 
 Hub: [[azure-ai-102]]
 

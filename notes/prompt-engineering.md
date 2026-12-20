@@ -57,4 +57,4 @@ In [[microsoft-foundry]], prompts can be tested and refined directly within the 
 - [[foundry-agents]] — the system prompt defines an agent's behavior and boundaries.
 - [[responsible-ai]] — system prompts carry the safety boundaries.
 - [[microsoft-foundry]] — where prompts are tested and refined in the playground.
-- [[azure-ai-102]] — the active cert, which covers system and user prompts.
+- [[azure-ai-102]] — the next cert, which covers system and user prompts.

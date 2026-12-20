@@ -9,10 +9,10 @@ Top-level entry point. Browse by map of content (MOC):
 
 | Map | Covers |
 | --- | --- |
-| [[azure]] | AI-102 active; AZ-204 paused; AI-901 passed |
+| [[azure]] | AI-102 next; AZ-204 paused; AI-901 passed |
 | [[programming]] | Practice and building |
 | [[goals]] | Roadmaps, todo lists, current commitments |
-| [[finance]] | Cash flow and trading |
+| [[finance]] | Trading |
 | [[health]] | Training, intake, body weight |
 | [[lifestyle]] | Everything else |
 
