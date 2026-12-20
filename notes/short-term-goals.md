@@ -44,6 +44,6 @@ I've been a software engineering/CS mentee for a long time (2+ years) and used s
 
 - [[career-roadmap]] — the longer arc these feed.
 - [[competitive-programming-roadmap]] — the topic list behind the competitive-programming goals.
-- [[azure]] — the Azure certification track, currently active.
+- [[azure]] — the Azure certification track, AI-102 next.
 - [[project-ideas]] — overlapping build ideas.
 - [[things-todo]] — the near-term slice.
