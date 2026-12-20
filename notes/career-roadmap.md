@@ -12,7 +12,7 @@ The concrete near-term items already live in [[short-term-goals]]; this note is 
 
 ## Certifications
 
-Tracked in [[short-term-goals]]. Passed: [[azure-ai-901]] (AI-901). Active study: [[azure]] — AZ-204, [[azure-ai-103-microsoft-learn]].
+Tracked in [[short-term-goals]]. Passed: [[azure-ai-901]] (AI-901). Active study: [[azure-ai-102]] (AI-102). Paused: AZ-204, on the [[azure]] map.
 
 ## Skills to build
 

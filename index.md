@@ -9,7 +9,7 @@ Top-level entry point. Browse by map of content (MOC):
 
 | Map | Covers |
 | --- | --- |
-| [[azure]] | AZ-204 and AI-102 study notes; AI-901 passed |
+| [[azure]] | AI-102 active; AZ-204 paused; AI-901 passed |
 | [[programming]] | Practice and building |
 | [[goals]] | Roadmaps, todo lists, current commitments |
 | [[finance]] | Cash flow and trading |

@@ -10,13 +10,13 @@ Map of content for the Azure certification tracks.
 
 | Track | Status | Hub |
 | --- | --- | --- |
-| AZ-204 Developer Associate | active | this page |
+| AZ-204 Developer Associate | paused | this page |
 | AI-901 AI Fundamentals | passed | [[azure-ai-901]] |
-| AI-102 AI Engineer | active | [[azure-ai-103-microsoft-learn]] |
+| AI-102 AI Engineer | active | [[azure-ai-102]] |
 
 Open gaps: [[azure-study-todo]] · Practice bank: [[exam-questions]]
 
-## Developer Associate (AZ-204)
+## Developer Associate (AZ-204, paused)
 
 ### Compute
 - [[compute-solutions]] — shared responsibility model and where each option sits.
@@ -58,9 +58,9 @@ Hub: [[azure-ai-901]]
 - [[computer-vision]]
 - [[information-extraction]]
 
-## AI Engineer (AI-102)
+## AI Engineer (AI-102, active)
 
-Hub: [[azure-ai-103-microsoft-learn]]
+Hub: [[azure-ai-102]]
 
 - [[microsoft-foundry]]
 - [[foundry-sdk]]

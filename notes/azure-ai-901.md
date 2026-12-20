@@ -37,5 +37,5 @@ Study hub for the AI Fundamentals exam, kept as reference. The material used to 
 
 ## Related
 
-- [[azure-ai-103-microsoft-learn]] — the AI-102 track, which goes deeper on the same Foundry tooling.
+- [[azure-ai-102]] — the AI-102 track, which goes deeper on the same Foundry tooling.
 - [[exam-questions]] — practice question bank.

@@ -21,7 +21,8 @@ up: "[[goals]]"
 - practice using spring batch
 # Certifications
 - ~~azure ai fundamentals (AI-901)~~ passed
-- microsoft azure cloud developer associate
+- azure ai engineer associate (AI-102) — active, hub in [[azure-ai-102]]
+- microsoft azure cloud developer associate (AZ-204) — paused
 - aws developer
 - aws solution architect 
 - some big data certification
